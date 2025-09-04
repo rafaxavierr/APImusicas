@@ -1,0 +1,28 @@
+body {
+    margin: 0;
+    background-color: #ecd3d8;
+}
+
+header {
+    background-color: rgb(209, 89, 129);
+    height: 40px;
+    padding-top: 15px;
+}
+
+nav {
+    justify-content: space-between;
+    display: flex;
+    padding-left: 40px;
+    padding-right: 40px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav a {
+    color:#000000;
+    font-size: 21px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color:black
+}

@@ -1,0 +1,28 @@
+[
+    {
+      "nome": "2 Much",
+      "cantor": "Justin Bieber",
+      "imagem": "<img src='img/2much.jpg' width='100px'>"
+    },
+    {
+      "nome": "Congratulations",
+      "cantor": "Mac Miller e Ariana Grande",
+      "imagem": "<img src='img/congratulations.jpg' width='80px'>"
+    },
+    {
+      "nome": "Video Games",
+      "cantor": "Lana Del Rey",
+      "imagem": "<img src='img/videogames.jpg' width='100px'>"
+    },
+    {
+        "nome": "Mirrors",
+        "cantor": "Justin Timberlake",
+        "imagem": "<img src='img/mirrors.jpg' width='100px'>"
+      },
+      {
+        "nome": "Iris",
+        "cantor": "The Goo Goo Dolls",
+        "imagem": "<img src='img/iris.jpg' width='100px'>"
+      }
+  ]
+  
